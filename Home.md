@@ -26,8 +26,21 @@ Até que então tive a ideia de unificar alguns objetivos, eu gostaria de ajudar
 Tinha a demanda não suprida da empresa, a necessidade da conclusão da faculdade e a oportunidade de unir os dois a fim de além de um trabalho, deixar um legado que seja útil para alguém.
 
 ## Objetivo Geral
+Este projeto tem como objetivo principal estabelecer uma plataforma sólida para armazenar não somente os patrimônios de uma empresa organizados por categorias e sub-categorias, mas também montar a relação de qual colaborador está em possa de qual bem, assim como um histórico de cada colaborador.
+Talvez tão importante quanto os itens citados a cima o projeto visa oferecer também uma dashboard com estatísticas a cerca dos patrimônios, assim como relatórios para download, enviados via e-mail ao final do mês e também alertas caso bens de um valor "x" ou superior sejam baixados da base de dados.
 
 ## Objetivos Específicos
+A fim de estabelecer certa linearidade e guiar de maneira mais objetiva o desenvolvimento do projeto, traçamos alguns objetivos específicos a serem alcançados.
+* Determinar a ideia de projeto e as suas intenções/funcionalidades;
+* Escrever a Wiki do projeto;
+* Estudar tecnologias necessárias para a realização do projeto;
+* Estabelecer os requisitos(funcionais e não funcionais do projeto);
+* Desenvolver a prototipação de telas do projeto;
+* Escrever o referencial teórico na Wiki;
+* Escrever as referências bibliográficas na Wiki;
+* Desenvolver artes necessárias para o projeto(logo/identidade);
+* Estabelecer uma licença para o projeto;
+* Desenvolver e atualizar o README do projeto;
 
 ## Requisitos
 
