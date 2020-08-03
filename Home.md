@@ -21,8 +21,9 @@ Ou seja, até aquele momento a empresa estava com aproximadamente 2 anos e meio,
 Desde este dia as ideias de como ter em mãos a informação de quem está com qual item começaram a surgir na minha mente.
 
 ## Justificativa
-
-## O que inspirou esse projeto?
+Conforme citei no tópico anterior, dado conforme o contexto da época eu precisava encontrar uma solução para este problema.
+Até que então tive a ideia de unificar alguns objetivos, eu gostaria de ajudar a empresa a sanar este problema, minha graduação na área de TI necessitava de um projeto de conclusão de curso, aí estava o melhor dos cenários que eu poderia imaginar.
+Tinha a demanda não suprida da empresa, a necessidade da conclusão da faculdade e a oportunidade de unir os dois a fim de além de um trabalho, deixar um legado que seja útil para alguém.
 
 ## Objetivo Geral
 
