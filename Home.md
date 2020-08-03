@@ -43,6 +43,7 @@ A fim de estabelecer certa linearidade e guiar de maneira mais objetiva o desenv
 * Desenvolver e atualizar o README do projeto;
 
 ## Requisitos
+A fim de não poluir esta página, os requisitos do projeto podem ser vistos [nesta página](https://github.com/MaicomMR/EstateCare/wiki/Requisitos).
 
 ## Protótipos de Telas
 
